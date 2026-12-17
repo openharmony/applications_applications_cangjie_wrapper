@@ -184,7 +184,7 @@ public enum Display <: ToString {
     AutoScreenBrightness
     |
     /**
-     * Indicates the value of AutoScreenBrightness when automatic screen brightness adjustment is used.
+     * Indicates the value of AutoScreenBrightnessMode when automatic screen brightness adjustment is used.
      */
     @!APILevel[
         since: "26.1.0",
